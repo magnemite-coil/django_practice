@@ -2,7 +2,7 @@ boto==2.49.0
 certifi==2021.10.8
 charset-normalizer==2.0.9
 defusedxml==0.7.1
-Django==2.2.2
+Django==5.2.20
 django-allauth==0.39.1
 django-cors-headers==3.0.2
 django-ses==0.8.9
