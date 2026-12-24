@@ -6,7 +6,7 @@ Django==2.2.2
 django-allauth==0.39.1
 django-cors-headers==3.0.2
 django-ses==0.8.9
-djangorestframework==3.9.2
+djangorestframework==3.18.2
 future==0.18.2
 gunicorn==19.9.0
 idna==3.3
